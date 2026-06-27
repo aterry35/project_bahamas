@@ -1,0 +1,105 @@
+<svg viewBox="0 0 880 824" xmlns="http://www.w3.org/2000/svg" role="img" font-family="DejaVu Sans, Arial, sans-serif">
+<title>On-device UI mockups: Home normal, Home danger with alarm, Settings menu, Edit value, and the control legend</title>
+<desc>Four 320x240 landscape screen mockups for the ST7789 TFT plus a five-verb control legend for the encoder and KEY0 button.</desc>
+<rect x="0" y="0" width="880" height="824" rx="14" fill="#ffffff"/>
+<rect x="6" y="6" width="868" height="812" rx="12" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+<text x="28" y="40" font-size="23" font-weight="700" fill="#0f172a">On-Device UI — Screens &amp; Controls</text>
+<text x="28" y="62" font-size="13.5" fill="#475569">ST7789 2.0″ TFT (320×240 landscape). Encoder + KEY0. Home is the only data screen; period/rates reachable via the secondary line.</text>
+<text x="30" y="88" font-size="13" font-weight="700" fill="#334155">Home — normal</text>
+<g transform="translate(30,96) scale(1.18)">
+<rect x="0" y="0" width="320" height="240" rx="14" fill="#0a0a0b" stroke="#334155" stroke-width="1.5"/>
+<rect x="8" y="8" width="304" height="30" rx="6" fill="#15803d"/>
+<circle cx="22" cy="23" r="5" fill="#eafff0"/><text x="34" y="28" font-size="15" font-weight="700" fill="#eafff0">NORMAL</text>
+<text x="306" y="28" font-size="13" fill="#d1fae5" text-anchor="end">12:30:45</text>
+<rect x="232" y="16" width="14" height="14" rx="2" fill="none" stroke="#bbf7d0" stroke-width="1.5"/><text x="239" y="27" font-size="9" fill="#bbf7d0" text-anchor="middle">SD</text>
+<text x="16" y="66" font-size="14" font-weight="700" fill="#38bdf8">PITCH</text>
+<text x="16" y="104" font-size="33" font-weight="700" fill="#ffffff">+2.3°</text>
+<rect x="16" y="122" width="132" height="6" rx="3" fill="#1f2937"/><line x1="82.0" y1="118" x2="82.0" y2="132" stroke="#475569" stroke-width="1.5"/><polygon points="81.28,116 93.28,116 87.28,126" fill="#38bdf8"/>
+<text x="16" y="146" font-size="10" fill="#64748b">−30      0      +30</text>
+<line x1="160" y1="52" x2="160" y2="150" stroke="#1f2937" stroke-width="1.5"/>
+<text x="176" y="66" font-size="14" font-weight="700" fill="#4ade80">ROLL</text>
+<text x="176" y="104" font-size="33" font-weight="700" fill="#ffffff">−1.6°</text>
+<rect x="176" y="122" width="128" height="6" rx="3" fill="#1f2937"/><line x1="240.0" y1="118" x2="240.0" y2="132" stroke="#475569" stroke-width="1.5"/><polygon points="226.32,116 238.32,116 232.32,126" fill="#4ade80"/>
+<text x="176" y="146" font-size="10" fill="#64748b">−30      0      +30</text>
+<rect x="8" y="156" width="304" height="30" rx="6" fill="#111827"/>
+<text x="16" y="176" font-size="13" fill="#cbd5e1">Roll T 9.8s     Pitch T 7.2s</text>
+<text x="304" y="176" font-size="11" fill="#64748b" text-anchor="end">‹ turn ›</text>
+<text x="16" y="208" font-size="11" fill="#94a3b8">Turn: info    Press: menu    KEY0: brightness</text>
+</g>
+<text x="442" y="88" font-size="13" font-weight="700" fill="#334155">Home — danger + alarm overlay</text>
+<g transform="translate(442,96) scale(1.18)">
+<rect x="0" y="0" width="320" height="240" rx="14" fill="#0a0a0b" stroke="#334155" stroke-width="1.5"/>
+<rect x="8" y="8" width="304" height="30" rx="6" fill="#b91c1c"/>
+<circle cx="22" cy="23" r="5" fill="#fee2e2"/><text x="34" y="28" font-size="15" font-weight="700" fill="#fee2e2">DANGER</text>
+<text x="306" y="28" font-size="13" fill="#fecaca" text-anchor="end">12:31:02</text>
+<text x="16" y="66" font-size="14" font-weight="700" fill="#38bdf8">PITCH</text>
+<text x="16" y="104" font-size="33" font-weight="700" fill="#ffffff">+3.1°</text>
+<rect x="16" y="122" width="132" height="6" rx="3" fill="#1f2937"/><line x1="82.0" y1="118" x2="82.0" y2="132" stroke="#475569" stroke-width="1.5"/><polygon points="89.2,116 101.2,116 95.2,126" fill="#38bdf8"/>
+<line x1="160" y1="52" x2="160" y2="150" stroke="#1f2937" stroke-width="1.5"/>
+<text x="176" y="66" font-size="14" font-weight="700" fill="#f87171">ROLL</text>
+<text x="176" y="104" font-size="33" font-weight="700" fill="#fca5a5">−27.4°</text>
+<rect x="176" y="122" width="128" height="6" rx="3" fill="#1f2937"/><line x1="240.0" y1="118" x2="240.0" y2="132" stroke="#475569" stroke-width="1.5"/><polygon points="175.12,116 187.12,116 181.12,126" fill="#ef4444"/>
+<rect x="8" y="154" width="304" height="34" rx="6" fill="#991b1b" stroke="#ef4444" stroke-width="1.5"/>
+<text x="160" y="170" font-size="14" font-weight="700" fill="#fee2e2" text-anchor="middle">⚠ DANGER — ROLL 27°</text>
+<text x="160" y="183" font-size="11" fill="#fecaca" text-anchor="middle">KEY0 = ACKNOWLEDGE</text>
+<text x="16" y="208" font-size="11" fill="#94a3b8">KEY0 / Press: acknowledge &amp; silence buzzer</text>
+</g>
+<text x="30" y="426" font-size="13" font-weight="700" fill="#334155">Settings menu</text>
+<g transform="translate(30,434) scale(1.18)">
+<rect x="0" y="0" width="320" height="240" rx="14" fill="#0a0a0b" stroke="#334155" stroke-width="1.5"/>
+<rect x="8" y="8" width="304" height="30" rx="6" fill="#1e293b"/>
+<text x="16" y="28" font-size="15" font-weight="700" fill="#e2e8f0">SETTINGS</text>
+<text x="306" y="28" font-size="12" fill="#94a3b8" text-anchor="end">▲ ▼</text>
+<text x="16" y="58" font-size="13.5" fill="#cbd5e1">Roll warning</text>
+<text x="298" y="58" font-size="13.5" fill="#7dd3fc" text-anchor="end">15°</text>
+<rect x="8" y="65" width="296" height="23" rx="4" fill="#1d4ed8"/>
+<text x="16" y="81" font-size="13.5" font-weight="700" fill="#ffffff">Roll danger</text>
+<text x="298" y="81" font-size="13.5" font-weight="700" fill="#dbeafe" text-anchor="end">25°</text>
+<text x="16" y="104" font-size="13.5" fill="#cbd5e1">Pitch warning</text>
+<text x="298" y="104" font-size="13.5" fill="#7dd3fc" text-anchor="end">5°</text>
+<text x="16" y="127" font-size="13.5" fill="#cbd5e1">Pitch danger</text>
+<text x="298" y="127" font-size="13.5" fill="#7dd3fc" text-anchor="end">8°</text>
+<text x="16" y="150" font-size="13.5" fill="#cbd5e1">Brightness</text>
+<text x="298" y="150" font-size="13.5" fill="#7dd3fc" text-anchor="end">80%</text>
+<text x="16" y="173" font-size="13.5" fill="#cbd5e1">Logging</text>
+<text x="298" y="173" font-size="13.5" fill="#7dd3fc" text-anchor="end">ON</text>
+<text x="16" y="196" font-size="13.5" fill="#cbd5e1">Zero-calibrate</text>
+<text x="298" y="196" font-size="13.5" fill="#7dd3fc" text-anchor="end">›</text>
+<rect x="310" y="48" width="4" height="152" rx="2" fill="#1f2937"/><rect x="310" y="60" width="4" height="40" rx="2" fill="#475569"/>
+<text x="16" y="225" font-size="11" fill="#94a3b8">Turn: move    Press: select    KEY0: back</text>
+</g>
+<text x="442" y="426" font-size="13" font-weight="700" fill="#334155">Edit value</text>
+<g transform="translate(442,434) scale(1.18)">
+<rect x="0" y="0" width="320" height="240" rx="14" fill="#0a0a0b" stroke="#334155" stroke-width="1.5"/>
+<rect x="8" y="8" width="304" height="30" rx="6" fill="#1e293b"/>
+<text x="160" y="28" font-size="15" font-weight="700" fill="#e2e8f0" text-anchor="middle">ROLL WARNING</text>
+<polygon points="160,58 150,74 170,74" fill="#3b82f6"/>
+<text x="160" y="128" font-size="48" font-weight="700" fill="#ffffff" text-anchor="middle">15°</text>
+<polygon points="160,166 150,150 170,150" fill="#3b82f6"/>
+<rect x="60" y="176" width="200" height="7" rx="3.5" fill="#1f2937"/><rect x="60" y="176" width="57" height="7" rx="3.5" fill="#2563eb"/>
+<text x="160" y="200" font-size="12" fill="#94a3b8" text-anchor="middle">range 5 – 40°   (must stay &lt; danger 25°)</text>
+<text x="160" y="225" font-size="11" fill="#94a3b8" text-anchor="middle">Turn: adjust    Press: save    KEY0: cancel</text>
+</g>
+<rect x="28" y="730" width="824" height="74" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="40" y="752" font-size="13" font-weight="700" fill="#0f172a">Controls — one verb per input, on every screen</text>
+<circle cx="54" cy="776" r="11" fill="#0d9488"/>
+<text x="54" y="780" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">⟳</text>
+<text x="72" y="773" font-size="12" font-weight="700" fill="#0f172a">Turn</text>
+<text x="72" y="787" font-size="10.5" fill="#475569">move / adjust</text>
+<circle cx="222" cy="776" r="11" fill="#2563eb"/>
+<text x="222" y="780" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">⏺</text>
+<text x="240" y="773" font-size="12" font-weight="700" fill="#0f172a">Press</text>
+<text x="240" y="787" font-size="10.5" fill="#475569">select / confirm</text>
+<circle cx="390" cy="776" r="11" fill="#7c3aed"/>
+<text x="390" y="780" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">⏺⟲</text>
+<text x="408" y="773" font-size="12" font-weight="700" fill="#0f172a">Hold press</text>
+<text x="408" y="787" font-size="10.5" fill="#475569">zero-calibrate</text>
+<circle cx="558" cy="776" r="11" fill="#b45309"/>
+<text x="558" y="780" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">▢</text>
+<text x="576" y="773" font-size="12" font-weight="700" fill="#0f172a">KEY0</text>
+<text x="576" y="787" font-size="10.5" fill="#475569">back / acknowledge</text>
+<circle cx="726" cy="776" r="11" fill="#be123c"/>
+<text x="726" y="780" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">▢▢</text>
+<text x="744" y="773" font-size="12" font-weight="700" fill="#0f172a">Hold KEY0</text>
+<text x="744" y="787" font-size="10.5" fill="#475569">brightness day/dim/night</text>
+</svg>

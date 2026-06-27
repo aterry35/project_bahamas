@@ -1,0 +1,63 @@
+<svg viewBox="0 0 1290 580" xmlns="http://www.w3.org/2000/svg" font-family="DejaVu Sans Mono, Menlo, monospace">
+<rect x="0" y="0" width="1290" height="580" rx="14" fill="#ffffff"/>
+<rect x="6" y="6" width="1278" height="568" rx="12" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+<text x="26" y="38" font-size="22" font-weight="700" fill="#0f172a" font-family="DejaVu Sans, Arial, sans-serif">UI v1 — 128×64 OLED screens (yellow top strip / blue body)</text>
+<text x="40" y="60" font-size="13" font-weight="700" fill="#334155" font-family="DejaVu Sans, Arial">Boot / self-test</text>
+<rect x="40" y="70" width="384" height="192" rx="10" fill="#000000" stroke="#334155" stroke-width="1.5"/>
+<line x1="40" y1="118" x2="424" y2="118" stroke="#3a3a1a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="50" y="102" font-size="17" fill="#FFC81E" text-anchor="start" font-weight="bold">MPU:OK SD:OK OLED:OK</text>
+<text x="50" y="144" font-size="18" fill="#2BC4F2" text-anchor="start" font-weight="normal">I2C found: 3C 68</text>
+<text x="50" y="172" font-size="16" fill="#2BC4F2" text-anchor="start" font-weight="normal">Roll/Pitch monitor v1.0</text>
+<text x="50" y="202" font-size="18" fill="#2BC4F2" text-anchor="start" font-weight="normal">Calib gyro [####  ]</text>
+<text x="50" y="232" font-size="16" fill="#2BC4F2" text-anchor="start" font-weight="normal">hold still...</text>
+<text x="452" y="60" font-size="13" font-weight="700" fill="#334155" font-family="DejaVu Sans, Arial">Home — normal</text>
+<rect x="452" y="70" width="384" height="192" rx="10" fill="#000000" stroke="#334155" stroke-width="1.5"/>
+<line x1="452" y1="118" x2="836" y2="118" stroke="#3a3a1a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="462" y="102" font-size="20" fill="#FFC81E" text-anchor="start" font-weight="bold">NORMAL</text>
+<text x="826" y="102" font-size="18" fill="#FFC81E" text-anchor="end" font-weight="normal">12:30:45</text>
+<text x="462" y="158" font-size="18" fill="#2BC4F2" text-anchor="start" font-weight="normal">ROLL</text>
+<text x="824" y="162" font-size="34" fill="#2BC4F2" text-anchor="end" font-weight="bold">-12.4</text>
+<text x="462" y="202" font-size="18" fill="#2BC4F2" text-anchor="start" font-weight="normal">PITCH</text>
+<text x="824" y="206" font-size="34" fill="#2BC4F2" text-anchor="end" font-weight="bold">+3.1</text>
+<text x="462" y="246" font-size="15" fill="#2BC4F2" text-anchor="start" font-weight="normal">T 9.8/7.2s  BAT88% SDok</text>
+<text x="864" y="60" font-size="13" font-weight="700" fill="#334155" font-family="DejaVu Sans, Arial">Home — DANGER (alarm, blinks)</text>
+<rect x="864" y="70" width="384" height="192" rx="10" fill="#000000" stroke="#334155" stroke-width="1.5"/>
+<line x1="864" y1="118" x2="1248" y2="118" stroke="#3a3a1a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="874" y="102" font-size="20" fill="#FFC81E" text-anchor="start" font-weight="bold">DANGER</text>
+<text x="1238" y="102" font-size="18" fill="#FFC81E" text-anchor="end" font-weight="normal">12:31:02</text>
+<rect x="872" y="134" width="368" height="96" rx="6" fill="#2BC4F2"/>
+<text x="1056.0" y="174" font-size="20" fill="#001018" text-anchor="middle" font-weight="bold">! DANGER  ROLL 27</text>
+<text x="1056.0" y="208" font-size="18" fill="#001018" text-anchor="middle" font-weight="bold">KEY0 = ACK</text>
+<text x="874" y="250" font-size="14" fill="#2BC4F2" text-anchor="start" font-weight="normal">buzzer on  RED led</text>
+<text x="40" y="322" font-size="13" font-weight="700" fill="#334155" font-family="DejaVu Sans, Arial">Settings menu</text>
+<rect x="40" y="332" width="384" height="192" rx="10" fill="#000000" stroke="#334155" stroke-width="1.5"/>
+<line x1="40" y1="380" x2="424" y2="380" stroke="#3a3a1a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="50" y="364" font-size="20" fill="#FFC81E" text-anchor="start" font-weight="bold">SETTINGS</text>
+<text x="414" y="362" font-size="18" fill="#FFC81E" text-anchor="end" font-weight="normal">^v</text>
+<rect x="46" y="392" width="358" height="24" rx="3" fill="#2BC4F2"/>
+<text x="52" y="410" font-size="17" fill="#001018" text-anchor="start" font-weight="bold">> Roll warn</text>
+<text x="398" y="410" font-size="17" fill="#001018" text-anchor="end" font-weight="bold">15 d</text>
+<text x="52" y="438" font-size="17" fill="#2BC4F2" text-anchor="start" font-weight="normal">  Roll danger</text>
+<text x="398" y="438" font-size="17" fill="#2BC4F2" text-anchor="end" font-weight="normal">25 d</text>
+<text x="52" y="466" font-size="17" fill="#2BC4F2" text-anchor="start" font-weight="normal">  Pitch warn</text>
+<text x="398" y="466" font-size="17" fill="#2BC4F2" text-anchor="end" font-weight="normal">5 d</text>
+<text x="52" y="494" font-size="17" fill="#2BC4F2" text-anchor="start" font-weight="normal">  Contrast</text>
+<text x="398" y="494" font-size="17" fill="#2BC4F2" text-anchor="end" font-weight="normal">Med</text>
+<rect x="412" y="388" width="5" height="120" rx="2" fill="#3a3a1a"/><rect x="412" y="392" width="5" height="34" rx="2" fill="#2BC4F2"/>
+<text x="452" y="322" font-size="13" font-weight="700" fill="#334155" font-family="DejaVu Sans, Arial">Edit value</text>
+<rect x="452" y="332" width="384" height="192" rx="10" fill="#000000" stroke="#334155" stroke-width="1.5"/>
+<line x1="452" y1="380" x2="836" y2="380" stroke="#3a3a1a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="462" y="364" font-size="19" fill="#FFC81E" text-anchor="start" font-weight="bold">ROLL WARNING</text>
+<text x="644.0" y="444" font-size="40" fill="#2BC4F2" text-anchor="middle" font-weight="bold">15 deg</text>
+<text x="644.0" y="474" font-size="16" fill="#2BC4F2" text-anchor="middle" font-weight="normal">range 5 - 40</text>
+<text x="644.0" y="508" font-size="14" fill="#2BC4F2" text-anchor="middle" font-weight="normal">turn=adjust  press=save</text>
+<rect x="864" y="332" width="384" height="192" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="880" y="366" font-size="15" fill="#334155" font-family="DejaVu Sans, Arial">Controls (same as V2):</text>
+<text x="880" y="387" font-size="15" fill="#334155" font-family="DejaVu Sans, Arial">  turn = move / adjust</text>
+<text x="880" y="408" font-size="15" fill="#334155" font-family="DejaVu Sans, Arial">  press = select / confirm</text>
+<text x="880" y="429" font-size="15" fill="#334155" font-family="DejaVu Sans, Arial">  hold press = calibrate</text>
+<text x="880" y="450" font-size="15" fill="#334155" font-family="DejaVu Sans, Arial">  KEY0 = back / ACK alarm</text>
+<text x="880" y="471" font-size="15" fill="#334155" font-family="DejaVu Sans, Arial">  hold KEY0 = contrast</text>
+<text x="880" y="492" font-size="15" fill="#334155" font-family="DejaVu Sans, Arial">Status colour = R/Y/G LEDs</text>
+<text x="880" y="513" font-size="15" fill="#334155" font-family="DejaVu Sans, Arial">(OLED is monochrome)</text>
+</svg>
